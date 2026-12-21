@@ -33,3 +33,7 @@ From machine signals to business decisions: connecting shop-floor, MES and ERP d
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
 <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase">
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=matteosantolin&style=flat-square&label=Profile+views" alt="Profile views">
