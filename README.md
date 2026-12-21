@@ -8,8 +8,8 @@ From machine signals to business decisions: connecting shop-floor, MES and ERP d
 
 ## Education
 
-* MSc Management Engineering, ICT - Data Management · University of Modena and Reggio Emilia · 2024 - 2027
-* BSc Management Engineering · University of Modena and Reggio Emilia · 2021 - 2024
+- **MSc Management Engineering**, *ICT - Data Management* · University of Modena and Reggio Emilia · 2024 - 2027
+- **BSc Management Engineering** · University of Modena and Reggio Emilia · 2021 - 2024
 
 ## Tech Stack
 
